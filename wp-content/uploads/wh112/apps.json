@@ -56,7 +56,10 @@
             ],
             "category": "Finance",
             "rating": null,
-            "installs": "10+"
+            "installs": "10+",
+            "price": "",
+            "comfort": "",
+            "age": ""
         },
         {
             "key": "com.volumeboost.app",
@@ -89,7 +92,10 @@
             ],
             "category": "Music & Audio",
             "rating": null,
-            "installs": "500+"
+            "installs": "500+",
+            "price": "",
+            "comfort": "",
+            "age": ""
         }
     ]
 }
