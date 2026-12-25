@@ -1,0 +1,95 @@
+{
+    "platforms": [
+        {
+            "slug": "mobile",
+            "name": "Mobile"
+        },
+        {
+            "slug": "tv",
+            "name": "TV"
+        },
+        {
+            "slug": "vr",
+            "name": "VR"
+        },
+        {
+            "slug": "apps",
+            "name": "Apps"
+        }
+    ],
+    "link_labels": {
+        "play": "Google Play",
+        "quest": "Meta Quest",
+        "tv": "Android TV",
+        "itch": "itch.io",
+        "web": "Web"
+    },
+    "apps": [
+        {
+            "key": "com.pocketledger.cloud",
+            "name": "PL Calc - Pocket Ledger",
+            "short": "Calculator, ledger, cash memo and notepad for your money records, in sync.",
+            "release": "2026-11-21",
+            "release_label": "November 21, 2026",
+            "updated": "2026-11-21",
+            "updated_label": "November 21, 2026",
+            "platforms": [
+                "apps"
+            ],
+            "platform_names": [
+                "Apps"
+            ],
+            "url": "https://play.google.com/store/apps/details?id=com.pocketledger.cloud",
+            "links": {
+                "play": "https://play.google.com/store/apps/details?id=com.pocketledger.cloud"
+            },
+            "icon": "https://play-lh.googleusercontent.com/dD9TdYVhwGVFwRiN4a7NY8xyMrGGEoxDVNllrTcRJY6RNI-NuPm3MW8wFXwBPdNBS9zX8cmFacETh8cOsy7aMe0=w128",
+            "screens": [
+                "https://play-lh.googleusercontent.com/89ZXyZ1mCgqxPBUwSzrVqjqfUEDVaDzIRODQf9FYnw1FxadQhYA1rTEKza4oK8prsfe2GlVbTt8zedU2lSKoXA=h300",
+                "https://play-lh.googleusercontent.com/3x339DzEaGH_OcQG3s9uN2TBAH-Ij1xtCyH7jr4GX_0YXmq08qcRnK9ZzNTIoDptED_TQpG1Yikrqxb9dMZppA=h300",
+                "https://play-lh.googleusercontent.com/BG9ChONNC5xuwyhW3_kQNjEQ0DN4jPmODo4fqixp08BRwz4RS8pJtiJAjoOa5iuEstpOSb5X8pgDIZMzIrB4=h300",
+                "https://play-lh.googleusercontent.com/PU2vam1i5ek8AmV_8oAPUYZugSbDHt3TrHr3kNxSCO3S4ruw3dl6Vnl9J6hcm41kUhoG6xXxhabIzIHQrZMY4w=h300",
+                "https://play-lh.googleusercontent.com/cwgXbnOr4z2FVefJKvdRDs-M2PiCn7cnsUb-l1nXhlVCqmQASlDE3cT4ru7_29uQVN4VjGAtsWNzy4SkoYi0=h300",
+                "https://play-lh.googleusercontent.com/3EMZf0FS4AwBeyu4H6B9kMIMrXfAr3omXLx9OepnN1byigP0n3lC8pJogQMlxMCvXbYYZPLpExP4MptLpwKg=h300",
+                "https://play-lh.googleusercontent.com/xkcb7nSLxY8j-e7nNpEj9PmOMA_QD2tRDf9Oazrm9r2llpujb0BWLsxFQOU9yiI7QYW-kAUnezpOvLevo30A=h300",
+                "https://play-lh.googleusercontent.com/q-eOlZ4msLP_Fckr47PbjwMF8Ydi-yCRVIoffouVGEYvQfevJk2q085m3Y6zBUVObYrierp8SUCby0buspRwoA=h300"
+            ],
+            "category": "Finance",
+            "rating": null,
+            "installs": "10+"
+        },
+        {
+            "key": "com.volumeboost.app",
+            "name": "Volvibe: Volume Booster & EQ",
+            "short": "Louder sound in every app, with EQ, deeper bass, clearer voices and 3D sound.",
+            "release": "2026-11-21",
+            "release_label": "November 21, 2026",
+            "updated": "2026-11-21",
+            "updated_label": "November 21, 2026",
+            "platforms": [
+                "apps"
+            ],
+            "platform_names": [
+                "Apps"
+            ],
+            "url": "https://play.google.com/store/apps/details?id=com.volumeboost.app",
+            "links": {
+                "play": "https://play.google.com/store/apps/details?id=com.volumeboost.app"
+            },
+            "icon": "https://play-lh.googleusercontent.com/IM7fUj1l_A9h1yhV__Aq9P6c9S-yUFrzAIbhAZsZX-4rLtJ6lOyL-CUEV3jJZXOrR9HJ2iCkyw7FJQ7Ogx9AEQ=w128",
+            "screens": [
+                "https://play-lh.googleusercontent.com/xgx4qqLWUakhVK98bQoxuVcMgSTOgQlEIh8ThrtwK54b30osR2aLH-7EwYhhXtYIZVqbW-siS0oxJmw4v6IZSw=h300",
+                "https://play-lh.googleusercontent.com/qzTk71S6yTi6R5827YS9fts_jOU_8d6eqolzX8bwyYIxtIwFU8_tCInxPL3LVQcwPuElyXWKg5JlPTqdTPHePqc=h300",
+                "https://play-lh.googleusercontent.com/AwgCNMpRWOnRPxD69O6Oumny9VPSj95_ku9UWOJ9BkCpd6fLQW2yzuWL-tbuKotxfLfOtvYF_7F5A8iqIV1m8jE=h300",
+                "https://play-lh.googleusercontent.com/TumuaIVs_Kfq_sDfiWBBz0MisMTw45LGsf3f3bCTuLMm8IT3i4aXAV15umkTRck819EjxxeGiXkAc_Dscj7a=h300",
+                "https://play-lh.googleusercontent.com/YUuqa4kOBEkXDwVUxY1Ns_7zxzHk9MKqW5DMRaD-kvmMOdAs9uoBUUzKzvG520gZlxnKohWcM7mPC12k1eit=h300",
+                "https://play-lh.googleusercontent.com/rnu3aqGwRPtunUI_FLVWDgRmOcUzxAOnA4NXp0C7Ub9AWbPsNxm9N_cOldCk3fIlWMZ-aNKbFeEiN3UFjhrA=h300",
+                "https://play-lh.googleusercontent.com/WCmuC-lfzIg8cZbSppV9jENid2JKRBB09XoN7u6XZdVwmoME6A4jNIgsVKREe5RvyXqt4ARy8bjwIVYr-at_vQ=h300",
+                "https://play-lh.googleusercontent.com/sup3TT5aDp6HnVg8VZnvgQje1I9g2AHuJj7celwGMqEbqm2v-CO_UBMXWsR5KFLwqkXR7UgRQPgcLrx9mrfjlA=h300"
+            ],
+            "category": "Music & Audio",
+            "rating": null,
+            "installs": "500+"
+        }
+    ]
+}
