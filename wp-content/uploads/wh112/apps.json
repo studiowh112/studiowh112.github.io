@@ -64,7 +64,7 @@
         {
             "key": "com.volumeboost.app",
             "name": "Volvibe: Volume Booster & EQ",
-            "short": "Louder sound in every app, with EQ, deeper bass, clearer voices and 3D sound.",
+            "short": "Louder speaker &amp; headphones, bass booster, 10-band EQ and 3D sound in every app.",
             "release": "2026-11-21",
             "release_label": "November 21, 2026",
             "updated": "2026-11-21",
@@ -81,14 +81,14 @@
             },
             "icon": "https://play-lh.googleusercontent.com/IM7fUj1l_A9h1yhV__Aq9P6c9S-yUFrzAIbhAZsZX-4rLtJ6lOyL-CUEV3jJZXOrR9HJ2iCkyw7FJQ7Ogx9AEQ=w128",
             "screens": [
-                "https://play-lh.googleusercontent.com/xgx4qqLWUakhVK98bQoxuVcMgSTOgQlEIh8ThrtwK54b30osR2aLH-7EwYhhXtYIZVqbW-siS0oxJmw4v6IZSw=h300",
-                "https://play-lh.googleusercontent.com/qzTk71S6yTi6R5827YS9fts_jOU_8d6eqolzX8bwyYIxtIwFU8_tCInxPL3LVQcwPuElyXWKg5JlPTqdTPHePqc=h300",
-                "https://play-lh.googleusercontent.com/AwgCNMpRWOnRPxD69O6Oumny9VPSj95_ku9UWOJ9BkCpd6fLQW2yzuWL-tbuKotxfLfOtvYF_7F5A8iqIV1m8jE=h300",
-                "https://play-lh.googleusercontent.com/TumuaIVs_Kfq_sDfiWBBz0MisMTw45LGsf3f3bCTuLMm8IT3i4aXAV15umkTRck819EjxxeGiXkAc_Dscj7a=h300",
-                "https://play-lh.googleusercontent.com/YUuqa4kOBEkXDwVUxY1Ns_7zxzHk9MKqW5DMRaD-kvmMOdAs9uoBUUzKzvG520gZlxnKohWcM7mPC12k1eit=h300",
-                "https://play-lh.googleusercontent.com/rnu3aqGwRPtunUI_FLVWDgRmOcUzxAOnA4NXp0C7Ub9AWbPsNxm9N_cOldCk3fIlWMZ-aNKbFeEiN3UFjhrA=h300",
-                "https://play-lh.googleusercontent.com/WCmuC-lfzIg8cZbSppV9jENid2JKRBB09XoN7u6XZdVwmoME6A4jNIgsVKREe5RvyXqt4ARy8bjwIVYr-at_vQ=h300",
-                "https://play-lh.googleusercontent.com/sup3TT5aDp6HnVg8VZnvgQje1I9g2AHuJj7celwGMqEbqm2v-CO_UBMXWsR5KFLwqkXR7UgRQPgcLrx9mrfjlA=h300"
+                "https://play-lh.googleusercontent.com/pcsb/AEecphaKOjNfs43FcoS5KXKs-cP20e5_R8_aS1EuayB1jmsCte2q3AK16H0z6l2__5r6ECJuRegqa_Z-Zh0LJWuIyvJIvqeqCMU=h300",
+                "https://play-lh.googleusercontent.com/pcsb/AEecphYwFO2iz1Ho3HJbSYVv8wZmIlVIMLIDpBeKgBynz-y6a4L-fC0mA9vUr54SrSPB1WwoHzuEUsDRBZfln34aVoG3XtHJD4U=h300",
+                "https://play-lh.googleusercontent.com/pcsb/AEecphbQGMD4Pp0HaVkkXNaudMJISaou0KcQFAOPhstCapBcG-sMkdsh5Gupb-N4y63B0HIOQQHD3CWh0B2d0roFImqr4dFkEQ=h300",
+                "https://play-lh.googleusercontent.com/pcsb/AEecphYPEqFfYmOjM3B6_PAkT8jCCNFMNBnwPTgR9WDpMgFPqpDQ-oMP637wtxWN6xUtJgVx-nBfB86AzVnx4pzuo-6CGcIRzNM=h300",
+                "https://play-lh.googleusercontent.com/pcsb/AEecphY2jYT390NFsQfzRMgJKhPi0eO0TEzW11E3-MHd7TuY9_tSGRSh_6OfemEQsT7kgyrAqCSMpwePqpHdWbyqZtu-v-zVOfY=h300",
+                "https://play-lh.googleusercontent.com/pcsb/AEecphYoH8IjI6wwCGFM0DOnJ7dH32ySc80lh42Zwzw29vUVJmBod5Jgps6UC-O4TU-keRSe-RKvkJ6HyltE7RXYg2gtntg1jA=h300",
+                "https://play-lh.googleusercontent.com/pcsb/AEecphYyNFVF0Ax53wG3YnH_89g5kRpNS3GK_MA4zrW58NaEUiMn9TS4qIt8aMYAMkOG3h6eBe_uAdWuk8BEa6BFM5pfCL1LZQ=h300",
+                "https://play-lh.googleusercontent.com/pcsb/AEecphZTdITDAm-nNTZVCqZybJOrxw7N3O0ZeNnRGJIOoEh2pELzr4g3Vgm3EFX39-ikOqWmJ3jMCOdX9DJGcxDTkJaGkqjBxDF_=h300"
             ],
             "category": "Music & Audio",
             "rating": null,
@@ -97,5 +97,6 @@
             "comfort": "",
             "age": ""
         }
-    ]
+    ],
+    "updated": 1798222818
 }
